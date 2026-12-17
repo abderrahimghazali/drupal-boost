@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/scripts/detect-drupal-env.sh",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/scripts/detect-drupal-env.sh\"",
             "timeout": 10,
             "statusMessage": "Detecting Drupal environment..."
           }
@@ -18,7 +18,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/scripts/validate-drupal-code.sh",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/scripts/validate-drupal-code.sh\"",
             "timeout": 5,
             "statusMessage": "Validating Drupal code structure..."
           }
@@ -29,7 +29,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/scripts/detect-hosting-platform.sh",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/scripts/detect-hosting-platform.sh\"",
             "timeout": 5,
             "statusMessage": "Checking environment for command adaptation..."
           }
@@ -42,7 +42,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/scripts/check-coding-standards.sh",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/scripts/check-coding-standards.sh\"",
             "timeout": 10,
             "statusMessage": "Checking Drupal coding standards..."
           }
